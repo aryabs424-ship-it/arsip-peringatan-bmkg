@@ -1,0 +1,61 @@
+name: Panen peringatan BMKG
+
+on:
+  schedule:
+    # Tiap 30 menit.
+    #
+    # Angka ini bukan selera, tetapi ditentukan oleh umur peringatannya.
+    # Peringatan nowcast BMKG hanya berlaku sekitar 1 sampai 3 jam, lalu
+    # hilang dari umpan. Supaya tiap peringatan terlihat minimal dua kali
+    # sebelum kedaluwarsa, jeda panen harus jauh di bawah 1 jam.
+    # Kalau diubah jadi tiap beberapa jam, peringatan berumur pendek akan
+    # terlewat, dan angka "tidak ada peringatan" di katalog jadi menyesatkan.
+    #
+    # Bebannya sangat ringan: BMKG mengizinkan 60 permintaan per menit per
+    # alamat IP, sedangkan ini hanya sekitar 48 permintaan indeks per hari.
+    #
+    # Catatan: jadwal di GitHub Actions bersifat upaya terbaik, bukan jam
+    # pasti. Run bisa tertunda beberapa menit saat server sibuk, karena itu
+    # log mencatat waktu nyata tiap run, bukan waktu jadwal.
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: panen
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  panen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Jalankan pemanen
+        env:
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+        run: python harvest.py
+
+      - name: Simpan hasil ke repositori
+        run: |
+          git config user.name "panen-bot"
+          git config user.email "actions@github.com"
+          git add data
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan."
+            exit 0
+          fi
+          git commit -m "panen $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && exit 0
+            echo "Percobaan $i gagal, ulangi."
+            sleep 5
+          done
+          exit 1
