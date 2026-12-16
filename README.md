@@ -138,3 +138,17 @@ begitu saja akan salah.
 Jalankan sendiri kapan saja:
 
     python3 baca_peringatan.py
+
+## Catatan tentang berkas log
+
+`data/log/*.ndjson` hanya boleh berisi catatan panen yang benar benar berjalan
+dari GitHub Actions. Jangan memasukkan hasil percobaan dari komputer pribadi
+atau dari jaringan yang tidak bisa menjangkau BMKG. Baris log yang gagal karena
+jaringan setempat akan terbaca seolah pemanennya sempat mati, padahal tidak,
+dan itu merusak satu satunya cara membedakan "memang tidak ada peringatan" dari
+"pemanen sedang tidak jalan". Perbedaan itulah yang membuat arsip ini bisa
+dipakai untuk verifikasi.
+
+Untuk mencoba di komputer sendiri tanpa mengotori log, salin dulu repositorinya
+ke folder lain, atau kembalikan berkas lognya dengan `git checkout data/log`
+sesudah mencoba.
