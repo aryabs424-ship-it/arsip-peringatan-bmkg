@@ -61,15 +61,20 @@ berkas log.
 
 ## Batasan yang perlu diketahui sejak awal
 
-Jeda satu jam bukan selera, tetapi diukur dari data. Dari 7 peringatan nyata
-pada 16 Desember 2026, umur terpendek di umpan 125 menit, median 150 menit,
-terpanjang 185 menit. Jeda 60 menit membuat tiap peringatan terlihat minimal
-dua kali sebelum kedaluwarsa.
+Jeda satu jam bukan selera, tetapi diukur dari data. Dari 21 peringatan nyata
+pada 16 Desember 2026, umur peringatan di umpan, yaitu sejak diterbitkan sampai
+kedaluwarsa, paling pendek 72 menit, mediannya 150 menit, dan paling panjang
+231 menit. Dengan jeda 60 menit tidak ada satu pun peringatan yang terlewat
+sama sekali, dan hanya sekitar 4 persen yang cuma sempat terlihat satu kali.
 
-Jangan dilonggarkan sampai 2 jam atau lebih. Pada sampel itu tidak ada satu pun
-peringatan yang masih terlihat dua kali, dan sebagian sudah terlewat sama
-sekali, sehingga angka tidak ada peringatan di katalog jadi menyesatkan. Ukur
-ulang angka ini setelah arsip beberapa minggu terkumpul.
+Jangan dilonggarkan sampai 90 menit atau lebih. Pada sampel itu sebagian
+peringatan sudah mulai terlewat, dan peringatan yang terlewat akan tercatat
+seolah tidak pernah ada, sehingga angka tidak ada peringatan di katalog jadi
+menyesatkan.
+
+Angka 72 menit itu batas bawah yang diketahui sejauh ini. Ukur ulang setelah
+arsip beberapa minggu terkumpul, dan percepat jedanya kalau ternyata ada
+peringatan yang lebih pendek dari itu.
 
 Bebannya sangat ringan. BMKG mengizinkan 60 permintaan per menit per alamat IP,
 sedangkan pemanen ini hanya 24 permintaan indeks per hari.
