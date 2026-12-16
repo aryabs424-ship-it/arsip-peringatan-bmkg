@@ -44,7 +44,9 @@ jobs:
 
       - name: Jalankan pemanen
         env:
-          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          # Kosong secara wajar: pemanen memakai alamat repositori ini sebagai
+          # identitas. Isi rahasia CONTACT_URL hanya kalau mau menggantinya.
+          CONTACT_URL: ${{ secrets.CONTACT_URL }}
         run: python harvest.py
 
       - name: Susun tabel dari berkas CAP

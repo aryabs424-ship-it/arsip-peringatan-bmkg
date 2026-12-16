@@ -14,17 +14,22 @@ Sumber: <https://www.bmkg.go.id/alerts/nowcast/id>, umpan RSS yang mencantumkan
 1. Buat repositori baru di GitHub.
 2. Taruh `harvest.py` di akar repositori.
 3. Taruh `harvest.yml` di `.github/workflows/harvest.yml`.
-4. Buka Settings, lalu Secrets and variables, lalu Actions, lalu buat rahasia
-   bernama `CONTACT_EMAIL` berisi alamat surel kamu. Ini dipakai sebagai
-   identitas jujur pada tiap permintaan.
-5. Buka tab Actions, pilih alur kerja Panen peringatan BMKG, lalu klik
+4. Buka tab Actions, pilih alur kerja Panen peringatan BMKG, lalu klik
    Run workflow sekali untuk mencoba.
-6. Periksa folder `data` setelah beberapa menit.
+5. Periksa folder `data` setelah beberapa menit.
+
+Tidak ada rahasia yang perlu diisi. Pemanen mengirim identitas berisi alamat
+repositori ini ke BMKG pada tiap permintaan, supaya jelas siapa yang mengambil
+data dan untuk apa. Sengaja bukan alamat surel: repositori ini publik, dan
+alamat surel di tempat publik akan dipanen robot spam. Dari halaman repositori,
+siapa pun di BMKG bisa menghubungi pemiliknya. Kalau suatu saat kamu memang mau
+memakai surel, isi rahasia `CONTACT_URL` di Settings, Secrets and variables,
+Actions.
 
 Jalankan di komputer sendiri untuk mencoba cepat:
 
 ```
-CONTACT_EMAIL=email@kamu.id python harvest.py
+python3 harvest.py
 ```
 
 ## Isi folder data

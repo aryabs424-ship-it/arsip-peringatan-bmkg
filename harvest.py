@@ -24,13 +24,14 @@ from datetime import datetime, timezone
 
 INDEX_URL = "https://www.bmkg.go.id/alerts/nowcast/id"
 
-# Identitas jujur. Ganti dengan alamat surel kamu, atau isi lewat rahasia
-# repositori bernama CONTACT_EMAIL di pengaturan GitHub.
-CONTACT = os.environ.get("CONTACT_EMAIL", "ganti-dengan-email-kamu@contoh.id")
-USER_AGENT = (
-    "meteomind-warning-archive/0.1 "
-    "(arsip riset peringatan dini cuaca Indonesia; kontak: {})".format(CONTACT)
-)
+CONTACT = os.environ.get("CONTACT_URL", "https://github.com/aryabs424-ship-it/arsip-peringatan-bmkg")
+# Identitas ini dikirim ke BMKG di tiap permintaan, supaya jelas siapa yang
+# mengambil data dan untuk apa. Sengaja memakai alamat repositori, bukan surel:
+# repositori ini publik, dan alamat surel di tempat publik akan dipanen robot
+# spam. Dari halaman repositori, siapa pun di BMKG bisa menghubungi pemiliknya.
+# Kalau suatu saat perlu surel, isi rahasia CONTACT_URL di pengaturan Actions.
+USER_AGENT = ("meteomind-warning-archive/0.1 "
+              "(arsip riset peringatan dini cuaca Indonesia; kontak: {})".format(CONTACT))
 
 DATA = "data"
 DIR_RSS = os.path.join(DATA, "rss")
