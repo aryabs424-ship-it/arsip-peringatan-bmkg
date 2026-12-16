@@ -2,22 +2,24 @@ name: Panen peringatan BMKG
 
 on:
   schedule:
-    # Tiap 30 menit.
+    # Tiap jam.
     #
     # Angka ini bukan selera, tetapi ditentukan oleh umur peringatannya.
-    # Peringatan nowcast BMKG hanya berlaku sekitar 1 sampai 3 jam, lalu
-    # hilang dari umpan. Supaya tiap peringatan terlihat minimal dua kali
-    # sebelum kedaluwarsa, jeda panen harus jauh di bawah 1 jam.
-    # Kalau diubah jadi tiap beberapa jam, peringatan berumur pendek akan
-    # terlewat, dan angka "tidak ada peringatan" di katalog jadi menyesatkan.
+    # Diukur dari 7 peringatan nyata pada 16 Desember 2026: umur terpendek
+    # di umpan 125 menit, median 150, terpanjang 185. Jeda 60 menit membuat
+    # tiap peringatan terlihat minimal dua kali sebelum kedaluwarsa.
+    # Jangan dilonggarkan sampai 2 jam atau lebih: di sampel itu tidak ada
+    # satu pun yang masih terlihat dua kali, dan sebagian sudah terlewat,
+    # sehingga angka "tidak ada peringatan" di katalog jadi menyesatkan.
+    # Ukur ulang angka ini setelah arsip beberapa minggu terkumpul.
     #
     # Bebannya sangat ringan: BMKG mengizinkan 60 permintaan per menit per
-    # alamat IP, sedangkan ini hanya sekitar 48 permintaan indeks per hari.
+    # alamat IP, sedangkan ini hanya 24 permintaan indeks per hari.
     #
     # Catatan: jadwal di GitHub Actions bersifat upaya terbaik, bukan jam
     # pasti. Run bisa tertunda beberapa menit saat server sibuk, karena itu
     # log mencatat waktu nyata tiap run, bukan waktu jadwal.
-    - cron: "*/30 * * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
 
 concurrency:

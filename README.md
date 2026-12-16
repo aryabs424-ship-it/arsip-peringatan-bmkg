@@ -1,6 +1,6 @@
 # Arsip peringatan dini cuaca BMKG
 
-Merekam peringatan dini cuaca BMKG setiap 30 menit, supaya ada arsipnya.
+Merekam peringatan dini cuaca BMKG setiap jam, supaya ada arsipnya.
 
 Umpan resmi BMKG hanya menampilkan peringatan yang **sedang berlaku**. Begitu
 kedaluwarsa, peringatan itu hilang dari umpan dan tidak bisa diambil lagi.
@@ -61,15 +61,18 @@ berkas log.
 
 ## Batasan yang perlu diketahui sejak awal
 
-Jeda 30 menit bukan selera, tetapi ditentukan umur peringatannya. Peringatan
-nowcast BMKG hanya berlaku sekitar 1 sampai 3 jam, lalu hilang dari umpan.
-Supaya tiap peringatan terlihat minimal dua kali sebelum kedaluwarsa, jeda
-panen harus jauh di bawah satu jam. Kalau diperlambat jadi tiap beberapa jam,
-peringatan berumur pendek akan terlewat, dan angka tidak ada peringatan di
-katalog jadi menyesatkan.
+Jeda satu jam bukan selera, tetapi diukur dari data. Dari 7 peringatan nyata
+pada 16 Desember 2026, umur terpendek di umpan 125 menit, median 150 menit,
+terpanjang 185 menit. Jeda 60 menit membuat tiap peringatan terlihat minimal
+dua kali sebelum kedaluwarsa.
 
-Bebannya tetap sangat ringan. BMKG mengizinkan 60 permintaan per menit per
-alamat IP, sedangkan pemanen ini hanya sekitar 48 permintaan indeks per hari.
+Jangan dilonggarkan sampai 2 jam atau lebih. Pada sampel itu tidak ada satu pun
+peringatan yang masih terlihat dua kali, dan sebagian sudah terlewat sama
+sekali, sehingga angka tidak ada peringatan di katalog jadi menyesatkan. Ukur
+ulang angka ini setelah arsip beberapa minggu terkumpul.
+
+Bebannya sangat ringan. BMKG mengizinkan 60 permintaan per menit per alamat IP,
+sedangkan pemanen ini hanya 24 permintaan indeks per hari.
 
 Jadwal di GitHub Actions bersifat upaya terbaik, bukan jam pasti. Run bisa
 tertunda beberapa menit saat server sibuk, dan sesekali terlewat. Karena itu log
