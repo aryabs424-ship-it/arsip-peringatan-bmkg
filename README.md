@@ -94,3 +94,37 @@ server, proyek ini berhenti bukan karena izin tetapi karena teknis.
 
 Data peringatan berasal dari Badan Meteorologi, Klimatologi, dan Geofisika
 (BMKG). Cantumkan ini di tiap keluaran turunan.
+
+
+## Tabel hasil bacaan
+
+Berkas peringatan dari BMKG berbentuk CAP, yaitu XML standar internasional untuk
+peringatan dini. Bentuk itu lengkap tapi tidak enak dibaca dan tidak bisa
+langsung dibuka di Excel atau pandas. Karena itu `baca_peringatan.py` mengubahnya
+jadi dua tabel, dan tabel ini ikut diperbarui tiap jam oleh otomasi yang sama.
+
+`data/tabel/peringatan.csv` berisi satu baris untuk tiap wilayah yang
+diperingatkan. Ini tabel utama yang nanti dijodohkan dengan data kejadian.
+Dua kolom yang paling penting untuk verifikasi:
+
+- `jeda_menit`, selisih antara peringatan diterbitkan dan cuacanya mulai
+  berlaku. Inilah waktu yang dipunyai orang untuk bertindak.
+- `durasi_menit`, lama peringatan berlaku.
+
+`data/tabel/poligon.csv` berisi satu baris untuk tiap poligon wilayah, dalam
+format WKT, supaya bisa langsung dibuka di QGIS atau dibaca GeoPandas tanpa
+diolah lagi.
+
+Catatan teknis yang mudah terlewat: CAP menulis koordinat sebagai
+`lintang,bujur`, sedangkan WKT menulisnya terbalik sebagai `bujur lintang`.
+Pembaca ini sudah menukar urutannya. Kalau suatu saat poligonnya tampak
+terlempar ke tempat yang salah di peta, bagian itu yang pertama perlu dicek.
+
+Waktu disimpan dua kali: apa adanya dari BMKG beserta zona waktunya, dan versi
+yang sudah diseragamkan ke UTC. Yang kedua dipakai untuk membandingkan antar
+wilayah, karena Indonesia punya tiga zona waktu dan membandingkan jam lokal
+begitu saja akan salah.
+
+Jalankan sendiri kapan saja:
+
+    python3 baca_peringatan.py
