@@ -1,3 +1,4 @@
 {"run_utc": "2026-12-16T01:15:05.463117+00:00", "index_status": 200, "n_items": 7, "n_new": 7, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 7.4}
 {"run_utc": "2026-12-16T03:45:55.380764+00:00", "index_status": 200, "n_items": 15, "n_new": 14, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 19.4}
 {"run_utc": "2026-12-16T05:51:35.541494+00:00", "index_status": null, "n_items": 0, "n_new": 0, "n_failed": 0, "rss_saved": false, "errors": ["indeks: URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"]}
+{"run_utc": "2026-12-16T05:52:03.903348+00:00", "index_status": 200, "n_items": 37, "n_new": 33, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 50.0}
