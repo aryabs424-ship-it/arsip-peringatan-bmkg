@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <?xml-stylesheet type="text/xsl" href="/cap/nowcast-rss-style.xsl"?>
+    <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+        <channel>
+            <title>Peringatan Dini Cuaca BMKG</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/rss.xml</link>
+            <description>Peringatan Dini Cuaca dari BMKG (Badan Meteorologi, Klimatologi, dan Geofisika)</description>
+            <atom:link href="https://www.bmkg.go.id/alerts/nowcast/id/rss.xml" rel="self" type="application/rss+xml"/>
+            <language>id</language>
+            <copyright>public domain</copyright>
+            <pubDate>Sat, 19 Dec 2026 19:40:36 +0000</pubDate>
+            <lastBuildDate>Sat, 19 Dec 2026 19:40:36 +0000</lastBuildDate>
+            <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+            
+        <item>
+            <title>Hujan Lebat disertai Petir di Sulawesi Selatan</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSL20261219009_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 20 December 2026, 04:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BONTOA, BUNGORO, LABAKKANG, LAU, MANDALLE, MARANG, MAROS BARU, MINASA TENE, PANGKAJENE, PUJANANTING, SEGERI, TANETE RIAJA, TANETE RILAU.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 07:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.73.009</guid>
+            <pubDate>Sun, 20 Dec 2026 03:30:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Nusa Tenggara Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CNB20261219009_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 20 December 2026, 02:25 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di AMBALAWI, BRANG ENE, BRANG REA, JEREWEH, KEMPO, LEMBAR, LUNYUK, MALUK, MANGGALEWA, ORONG TELU, PEKAT, PRAYA BARAT, PRAYA BARAT DAYA, SEKONGKANG, SEKOTONG, SOROMANDI, TALIWANG.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 05:30 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.52.009</guid>
+            <pubDate>Sun, 20 Dec 2026 02:20:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Riau</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CRU20261219007_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 20 December 2026, 01:30 WIB di sebagian wilayah Riau, khususnya di BAGAN SINEMBAH, BANDAR SEI KIJANG, BANGKINANG, BANGKO, BANGKO PUSAKO, BATU HAMPAR, BUKIT KAPUR, BUKIT RAYA, DAYUN, GUNUNG SAHILAN, HULU KUANTAN, KABUN, KAMPAR, KAMPAR KIRI, KAMPAR KIRI HILIR, KAMPAR KIRI TENGAH, KAMPAR TIMUR, KAMPAR UTARA, KANDIS, KEPENUHAN HULU, KERINCI KANAN, KOTO KAMPAR HULU, KUNTO DARUSSALAM, KUOK, LOGAS TANAH DARAT, LUBUK DALAM, MANDAU, MANDAU, MARPOYAN DAMAI, MEMPURA, MINAS, PAGARAN TAPAH DARUSSALAM, PAYUNG SEKAKI, PEKAITAN, PELALAWAN, PENDALIAN IV KOTO, PERHENTIAN RAJA, PINGGIR, PINGGIR, RAMBAH SAMO, RANTAU KOPAR, RIMBA MELINTANG, ROKAN IV KOTO, RUMBAI, RUMBAI PESISIR, RUMBIO JAYA, SALO, SIAK, SIAK HULU, SINABOI, SINGINGI, SINGINGI HILIR, SUKAJADI, SUNGAI SEMBILAN, TAMBANG, TAMPAN, TANAH PUTIH, TANAH PUTIH TANJUNG MELAWAN, TANDUN, TAPUNG, TAPUNG HILIR, TAPUNG HULU, TENAYAN RAYA, TUALANG, UJUNG BATU, XIII KOTO KAMPAR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 04:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.14.007</guid>
+            <pubDate>Sun, 20 Dec 2026 01:20:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sulawesi Selatan</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSL20261219008_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 20 December 2026, 02:30 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BACUKIKI, BACUKIKI BARAT, BALUSU, BARRU, LABAKKANG, LANSIRANG, MANDALLE, MARANG, MATTIRO BULU, SEGERI, SUPPA, TANETE RILAU.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 05:30 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.73.008</guid>
+            <pubDate>Sun, 20 Dec 2026 02:20:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Selatan</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSS20261219008_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 20 December 2026, 01:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR KUMBANG, JEJAWI, MUARA KELINGI, PANGKALAN LAMPAM, RAMBUTAN, RAWAS ILIR, TANAH ABANG, TULUNG SELAPAN, TUNGKAL JAYA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 04:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.16.008</guid>
+            <pubDate>Sun, 20 Dec 2026 00:30:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSB20261219010_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 20 December 2026, 00:30 WIB di sebagian wilayah Sumatera Barat, khususnya di 2 X 11 ENAM LINGKUANG, 2 X 11 KAYU TANAM, AMPEK NAGARI, ASAM JUJUHAN, BATANG ANAI, BATANG GASAN, BATANG KAPAS, BAYANG, BUKIK BARISAN, BUKIT SUNDI, DANAU KEMBAR, ENAM LINGKUNG, GUNUNG TALANG, HARAU, IV JURAI, IV KOTO AUR MALINTANG, IV NAGARI BAYANG UTARA, IX KOTO SUNGAI LASI, KAPUR IX, KOTO BARU, KOTO BESAR, KOTO PARIK GADANG DIATEH, KOTO SALAK, KOTO XI TARUSAN, KUBUNG, KUPITAN, LEMBANG JAYA, LENGAYANG, LUBUK ALUNG, LUBUK BASUNG, LUBUK SIKARAH, MUNGKA, NAN SABARIS, PADANG LAWEH, PADANG SAGO, PANGKALAN KOTO BARU, PARIAMAN SELATAN, PARIAMAN TIMUR, PARIAMAN UTARA, PATAMUAN, PAUH DUO, PAYUNG SEKAKI, RANAH PESISIR, SANGIR, SANGIR BALAI JANGGO, SANGIR BATANG HARI, SANGIR JUJUAN, SIBERUT BARAT DAYA, SIBERUT SELATAN, SIBERUT TENGAH, SIBERUT UTARA, SILUNGKANG, SINTUAK TOBOH GADANG, SIPORA SELATAN, SIPORA UTARA, SUNGAI GARINGGING, SUNGAI LIMAU, SUNGAI PAGU, SUNGAI RUMBAI, SUTERA, TANJUNG HARAPAN, TANJUNG MUTIARA, TIUMANG, ULAKAN TAPAKIH, V KOTO KAMPUNG DALAM, V KOTO TIMUR, VII KOTO SUNGAI SARIK, X KOTO DIATAS, X KOTO SINGKARAK.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 03:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.13.010</guid>
+            <pubDate>Sun, 20 Dec 2026 00:20:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Tengah</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKG20261219008_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 20 December 2026, 00:00 WIB di sebagian wilayah Kalimantan Tengah, khususnya di DUSUN TENGAH, MAHUNING RAYA, SANAMAN MANTIKEI, TEWAH.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 03:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.62.008</guid>
+            <pubDate>Sat, 19 Dec 2026 23:53:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKU20261219004_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 20 December 2026, 00:45 WITA di sebagian wilayah Kalimantan Utara, khususnya di BETAYAU, BUNYU, LUMBIS, MALINAU SELATAN, MALINAU SELATAN HILIR, MENTARANG, SEBUKU, SEKATAK, SEMBAKUNG, SEMBAKUNG ATULAI, SESAYAP, SESAYAP HILIR, SUNGAI TUBU, TANA LIA, TANJUNG PALAS TENGAH, TARAKAN BARAT, TARAKAN TENGAH, TARAKAN TIMUR, TARAKAN UTARA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 03:30 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.65.004</guid>
+            <pubDate>Sun, 20 Dec 2026 00:40:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Maluku</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CML20261219005_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 20 December 2026, 02:10 WIT di sebagian wilayah Maluku, khususnya di MNDONA HIERA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 05:10 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.81.005</guid>
+            <pubDate>Sun, 20 Dec 2026 01:40:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Aceh</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CAH20261219003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 19 December 2026, 23:46 WIB di sebagian wilayah Aceh, khususnya di JAYA, KOTA COT GLIE, KUALA BARU, PANGA, PASIE RAYA, PULAU BANYAK BARAT, SINGKIL UTARA, SUNGAI MAS, TEUNOM.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 04:07 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.11.003</guid>
+            <pubDate>Sat, 19 Dec 2026 23:36:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kep. Riau</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKR20261219008_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 19 December 2026, 23:21 WIB di sebagian wilayah Kep. Riau, khususnya di BELAT, BINTAN UTARA, BUNGURAN BARAT, BUNGURAN BATUBI, BUNGURAN SELATAN, BUNGURAN TENGAH, BUNGURAN TIMUR, BUNGURAN TIMUR LAUT, BURU, DURAI, KUNDUR, KUNDUR UTARA, MIDAI, PULAU TIGA, PULAU TIGA BARAT, SENAYANG, SERI KUALA LOBAM, SUAK MIDAI, TAMBELAN, TELOK SEBONG, TELUK BINTAN, UNGAR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 20 December 2026, 02:41 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.19.19.21.008</guid>
+            <pubDate>Sat, 19 Dec 2026 23:11:00 +0700</pubDate>
+        </item>
+        </channel>
+    </rss>
