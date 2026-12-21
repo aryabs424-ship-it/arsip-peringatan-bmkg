@@ -24,3 +24,4 @@
 {"run_utc": "2026-12-20T23:26:27.556357+00:00", "index_status": 200, "n_items": 25, "n_new": 25, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 26.5}
 {"run_utc": "2026-12-21T05:22:16.805539+00:00", "index_status": 200, "n_items": 23, "n_new": 23, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 24.1}
 {"run_utc": "2026-12-21T14:57:28.586785+00:00", "index_status": 200, "n_items": 24, "n_new": 24, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 42.8}
+{"run_utc": "2026-12-21T22:32:29.603024+00:00", "index_status": 200, "n_items": 14, "n_new": 14, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 14.7}
