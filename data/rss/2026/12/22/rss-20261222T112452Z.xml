@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <?xml-stylesheet type="text/xsl" href="/cap/nowcast-rss-style.xsl"?>
+    <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+        <channel>
+            <title>Peringatan Dini Cuaca BMKG</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/rss.xml</link>
+            <description>Peringatan Dini Cuaca dari BMKG (Badan Meteorologi, Klimatologi, dan Geofisika)</description>
+            <atom:link href="https://www.bmkg.go.id/alerts/nowcast/id/rss.xml" rel="self" type="application/rss+xml"/>
+            <language>id</language>
+            <copyright>public domain</copyright>
+            <pubDate>Tue, 22 Dec 2026 11:24:11 +0000</pubDate>
+            <lastBuildDate>Tue, 22 Dec 2026 11:24:11 +0000</lastBuildDate>
+            <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+            
+        <item>
+            <title>Hujan Lebat disertai Petir di Jawa Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJB20261222005_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 18:23 WIB di sebagian wilayah Jawa Barat, khususnya di ASTANAJAPURA, BANYURESMI, BEBER, CIBIUK, CIGANDAMEKAR, CIGASONG, CILIMUS, CIPATUJAH, GREGED, HARJAMUKTI, JATIWANGI, KADUNGORA, KARANGNUNGGAL, KASOKANDEL, LELES, LEMAHABANG, LEUWIGOONG, MAJALENGKA, MANDIRANCAN, MUNDU, PALASAH, PANCALANG, PANGATIKAN, PANGENAN, PANYINGKIRAN, PASAWAHAN, RAJAGALUH, SEDONG, SINDANG, SINDANGWANGI, SUKAHAJI, SUKAWENING, TALUN.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 20:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.32.005</guid>
+            <pubDate>Tue, 22 Dec 2026 18:13:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Timur</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKT20261222003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 19:20 WITA di sebagian wilayah Kalimantan Timur, khususnya di ANGGANA, MUARA ANCALONG, MUARA BADAK, MUARA KAMAN.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.64.003</guid>
+            <pubDate>Tue, 22 Dec 2026 19:07:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSB20261222005_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 18:15 WIB di sebagian wilayah Sumatera Barat, khususnya di BATANG ANAI, BUNGUS TELUK KABUNG, ENAM LINGKUNG, KINALI, KOTO BALINGKA, KOTO PARIK GADANG DIATEH, KOTO TANGAH, KURANJI, LUBUK ALUNG, LUBUK BEGALUNG, LUHAK NAN DUO, NAN SABARIS, NANGGALO, PADANG BARAT, PADANG SAGO, PADANG TIMUR, PADANG UTARA, PARIAMAN SELATAN, PARIAMAN TENGAH, PARIAMAN TIMUR, PARIAMAN UTARA, PAUH DUO, SANGIR, SANGIR JUJUAN, SINTUAK TOBOH GADANG, SUNGAI GARINGGING, SUNGAI LIMAU, SUNGAI PAGU, SUNGAIBEREMAS, ULAKAN TAPAKIH, V KOTO KAMPUNG DALAM, V KOTO TIMUR, VII KOTO SUNGAI SARIK.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 20:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.13.005</guid>
+            <pubDate>Tue, 22 Dec 2026 18:06:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Jawa Timur</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJT20261222007_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 18:30 WIB di sebagian wilayah Jawa Timur, khususnya di AMBUNTEN, ARJASA, AROSBAYA, ASEM ROWO, BALONGPANGGANG, BANGKALAN, BANYUATES, BATANG BATANG, BATU PUTIH, BATUAN, BATUMARMAR, BENJENG, BENOWO, BLEGA, BLUTO, BUBUTAN, BUDURAN, BULAK, BUNGAH, BURNEH, CAMPLONG, CANDI, CERME, DASUK, DEKET, DRIYOREJO, DUDUKSAMPEYAN, DUKUHPAKIS, DUKUN, DUNGKEK, GALIS, GALIS, GANDING, GAPURA, GAYAM, GAYUNGAN, GEDANGAN, GEGER, GENTENG, GLAGAH, GRESIK, GUBENG, GULUK-GULUK, GUNUNG ANYAR, JABON, JAMBANGAN, JRENGIK, KADUR, KALIANGET, KALITENGAH, KAMAL, KANGAYAN, KARANGBINANGUN, KARANGGENENG, KARANGPENANG, KARANGPILANG, KEBOMAS, KEDAMEAN, KEDUNGDUNG, KEDUNGPRING, KEMBANGBAHU, KENJERAN, KETAPANG, KLAMPIS, KOKOP, KONANG, KOTA SUMENEP, KREMBANGAN, KRIAN, KWANYAR, LABANG, LAKARSANTRI, LAMONGAN, LARANGAN, LAREN, LENTENG, MADURAN, MANDING, MANTUP, MANYAR, MENGANTI, MODUNG, MULYOREJO, NONGGUNONG, OMBEN, PACIRAN, PADEMAWU, PAKAL, PAKONG, PALENGGAAN, PAMEKASAN, PANCENG, PANGARENGAN, PASEAN, PASONGSONGAN, PEGANTENAN, PORONG, PRAGAAN, PROPPO, PUCUK, RA"AS, ROBATAL, RUBARU, RUNGKUT, SAMBIKEREP, SAMPANG, SANGKAPURA, SAPEKEN, SARIREJO, SARONGGI, SAWAHAN, SEDATI, SEMAMPIR, SEPULU, SIDAYU, SIDOARJO, SIMOKERTO, SOCAH, SOKOBANAH, SOLOKURO, SRESEH, SUGIO, SUKODADI, SUKODONO, SUKOLILO, SUKOMANUNGGAL, TALANGO, TAMAN, TAMBAK, TAMBAKSARI, TAMBELANGAN, TANAH MERAH, TANDES, TANGGULANGIN, TANJUNG BUMI, TEGALSARI, TENGGILIS MEJOYO, TIKUNG, TLANAKAN, TORJUN, TRAGAH, TULANGAN, TURI, UJUNGPANGKAH, WARU, WARU, WIYUNG, WONOAYU, WONOCOLO, WONOKROMO.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.35.007</guid>
+            <pubDate>Tue, 22 Dec 2026 18:00:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Bali</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CBL20261222004_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 19:00 WITA di sebagian wilayah Bali, khususnya di SALEMADEG BARAT.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.51.004</guid>
+            <pubDate>Tue, 22 Dec 2026 18:55:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Jambi</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJI20261222003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 17:42 WIB di sebagian wilayah Jambi, khususnya di BATANG ASAM, BETARA, BRAM ITAM, BUKITKERMAN, GUNUNG RAYA, JAMBI TIMUR, JANGKAT, JANGKAT TIMUR, KELILING DANAU, LEMBAH MASURAI, LIMBUR LUBUK MENGKUANG, MARO SEBO, MENDAHARA, MENDAHARA ULU, MESTONG, MUARA PAPALIK, MUARA SABAK BARAT, MUARA SABAK TIMUR, MUARA SIAU, PELAYANGAN, PENGABUAN, SUNGAI GELAM, SUNGAI MANAU, TABIR BARAT, TEBING TINGGI, TEBO TENGAH, TUNGKAL ULU.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 20:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.15.003</guid>
+            <pubDate>Tue, 22 Dec 2026 17:32:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Lampung</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CLG20261222007_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 18:00 WIB di sebagian wilayah Lampung, khususnya di BANDAR MATARAM, BANDAR SURABAYA, BUMI NABUNG, BUNGA MAYANG, DENTE TELADAS, GEDUNG AJI, GEDUNG MENENG, LAMBU KIBANG, MENGGALA, MENGGALA TIMUR, MERAKSA AJI, MESUJI TIMUR, MUARA SUNGKAI, NEGERI BESAR, PAKUAN RATU, PENAWAR AJI, RUMBIA, SEPUTIH MATARAM, SEPUTIH SURABAYA, SIMPANG PEMATANG, TAMAN NASIONAL WAY KAMBAS, TULANG BAWANG UDIK, WAY SERDANG.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.18.007</guid>
+            <pubDate>Tue, 22 Dec 2026 17:30:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Selatan</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKS20261222006_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 18:20 WITA di sebagian wilayah Kalimantan Selatan, khususnya di AMUNTAI TENGAH, ANGKINANG, BABIRIK, DAHA SELATAN, DAHA UTARA, DANAU PANGGANG, HANTAKAN, HARUYAN, KANDANGAN, KURIPAN, LABUAN AMAS SELATAN, LABUAN AMAS UTARA, LOKSADO, PULAULAUT TENGAH, PULAUSEBUKU, SIMPUR, SUNGAI PANDAN, TELAGA LANGSAT.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.63.006</guid>
+            <pubDate>Tue, 22 Dec 2026 18:10:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Nusa Tenggara Timur</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CNT20261222009_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 18:30 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di ADONARA BARAT, AIMERE, ALOK, ALOK TIMUR, AMARASI BARAT, AMARASI SELATAN, AMFOANG BARAT DAYA, AMFOANG BARAT LAUT, AMFOANG SELATAN, AMFOANG TENGAH, AMFOANG UTARA, BAJAWA, BAJAWA UTARA, BIBOKI SELATAN, BIBOKI TAN PAH, BIBOKI UTARA, BIKOMI NILULAT, BIKOMI SELATAN, BIKOMI TENGAH, BIKOMI UTARA, BORONG, CIBAL, CIBAL BARAT, ELAR, FATULEU BARAT, FATULEU TENGAH, FATUMNASI, GOLEWA, GOLEWA BARAT, GOLEWA SELATAN, HAWU MEHARA, ILE MANDIRI, INSANA, INSANA BARAT, INSANA TENGAH, IO KUFEU, JEREBUU, KANGAE, KATIKU TANA, KATIKU TANA SELATAN, KEWAPANTE, KOBALIMA TIMUR, KODI, KODI BALAGHAR, KODI BANGEDO, KODI UTARA, KOTA KEFAMENANU, KOTA KOMBA, KOTA TAMBOLAKA, KOTA WAIKABUBAK, KUPANG BARAT, LABOYA BARAT, LAENMANEN, LAMBA LEDA, LAMBOYA, LANDU LEKO, LANGKE REMBONG, LARANTUKA, LELAK, LEWA, LEWA TIDAHU, LOLI, LOURA, MALAKA TIMUR, MAPITARA, MUTIS, NAIBENU, PANTAI BARU, POCO RANAKA, POCO RANAKA TIMUR, RAHONG UTARA, RAIJUA, RAIMANUK, RANA MESE, REOK, REOK BARAT, RIUNG, RIUNG BARAT, ROTE  SELATAN, ROTE TENGAH, ROTE TIMUR, RUTENG, SAMBI RAMPAS, SASITAMEAN, SATAR MESE, SATAR MESE BARAT, SATAR MESE BARAT, SOA, SULAMU, TAKARI, WAE RII, WAIGETE, WANOKAKA, WEWEWA BARAT, WEWEWA SELATAN, WEWEWA TENGAH, WEWEWA TIMUR, WEWEWA UTARA, WOLOMEZE, WOTAN ULUMANDO.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:30 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.53.009</guid>
+            <pubDate>Tue, 22 Dec 2026 18:00:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Papua</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CPU20261222002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 19:05 WIT di sebagian wilayah Papua, khususnya di KAISENAR, SENGGI, TOWE, WEB.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 20:05 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.91.002</guid>
+            <pubDate>Tue, 22 Dec 2026 19:00:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Papua Selatan</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CPS20261222001_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 19:04 WIT di sebagian wilayah Papua Selatan, khususnya di AKAT, AMBATKWI, CITAK-MITAK, FIRIWAGE, JETSY, KAIBAR, KAWAGIT, KOLF BRAZA, KOMBAY, MANGGELUM, PASSUE BAWAH, PULAU TIGA, SAWA ERMA, SIRETS, SURU-SURU, TI  ZAIN, UNIR SIRAU.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:30 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.93.001</guid>
+            <pubDate>Tue, 22 Dec 2026 18:51:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Nusa Tenggara Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CNB20261222005_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 17:59 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di ALAS, ALAS BARAT, AMBALAWI, ASAKOTA, BATU LANTEH, BATU LAYAR, BAYAN, BRANG ENE, BRANG REA, BUER, CAKRANEGARA, GUNUNGSARI, JANAPRIA, JEREWEH, JEROWARU, KEDIRI, KERUAK, KILO, LABANGKA, LABUAPI, LABUHAN BADAS, LABUHAN HAJI, LAMBITU, LAMBU, LANGGUDU, LANTUNG, LAPE, LEMBAR, LENANGGUAR, LINGSAR, LOPOK, LUNYUK, MARONGE, MOYO HILIR, MOYO HULU, MPUNDA, NARMADA, ORONG TELU, PEKAT, PEMENANG, PLAMPANG, POTO TANO, PRAYA BARAT DAYA, PRAYA TENGAH, PRAYA TIMUR, PRINGGABAYA, RABA, RASANAE BARAT, RASANAE TIMUR, RHEE, ROPANG, SAKRA, SAKRA BARAT, SAKRA TIMUR, SAMBELIA, SANGGAR, SAPE, SEKONGKANG, SEKOTONG, SELONG, SEMBALUN, SETELUK, SOROMANDI, SURALAGA, SUWELA, TALIWANG, TAMBORA, TANJUNG, UNTER IWES, UTAN, WAWO, WERA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.52.005</guid>
+            <pubDate>Tue, 22 Dec 2026 17:47:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Jawa Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJB20261222004_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 16:56 WIB di sebagian wilayah Jawa Barat, khususnya di BABAKAN, BEBER, CIBALONG, CIDAHU, CIGANDAMEKAR, CILEDUG, CIMAHI, CIPATUJAH, CIWARU, GEBANG, JAPARA, KARANG KANCANA, LURAGUNG, PABEDILAN, PABUARAN, PAGELARAN, PASALEMAN, SEDONG, WALED.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 19:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.32.004</guid>
+            <pubDate>Tue, 22 Dec 2026 16:46:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Maluku Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CMU20261222001_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 19:15 WIT di sebagian wilayah Maluku Utara, khususnya di WEDA TENGAH.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:15 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.82.001</guid>
+            <pubDate>Tue, 22 Dec 2026 18:45:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSB20261222004_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 16:40 WIB di sebagian wilayah Sumatera Barat, khususnya di 2 X 11 ENAM LINGKUANG, 2 X 11 KAYU TANAM, AMPEK NAGARI, BATANG ANAI, BATANG GASAN, BONJOL, ENAM LINGKUNG, GUNUNGTULEH, HILIRAN GUMANTI, IV KOTO AUR MALINTANG, KINALI, KOTO BALINGKA, KOTO TANGAH, KURANJI, LUBUK ALUNG, LUBUK BASUNG, LUBUK BEGALUNG, LUBUK KILANGAN, LUHAK NAN DUO, MALALAK, NAN SABARIS, PADANG SAGO, PADANG SELATAN, PANTAI CERMIN, PASAMAN, PATAMUAN, PAUH, RANAH BATAHAN, SIMPANG ALAHAN MATI, SINTUAK TOBOH GADANG, SUNGAI GARINGGING, SUNGAIAUR, SUNGAIBEREMAS, TANJUNG MUTIARA, TIGO NAGARI, ULAKAN TAPAKIH, V KOTO KAMPUNG DALAM, V KOTO TIMUR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 18:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.13.004</guid>
+            <pubDate>Tue, 22 Dec 2026 16:37:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sulawesi Tenggara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CST20261222003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 18:00 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di AMONGGEDO, ANDOOLO, ANGGOTOA, ASERA, BARANGKA, BESULUTU, DURUKA, KATOBU, KONAWE, KONDA, KONTUNAGA, KUSAMBI, LAEYA, LAINEA, LANDONO, LASOLO, LASOLO KEPULAUAN, LATAMBAGA, LAWA, LEMBO, LOHIA, MELUHU, MOLAWE, OHEO, ONEMBUTE, PONDIDAHA, RANOMEETO, RANOMEETO BARAT, SABULAKOA, SAMATURU, TINONDO, TONGKUNO, UEPAI, WATOPUTE, WAWOTOBI, WOLASI, WONGGEDUKU BARAT.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 20:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.74.003</guid>
+            <pubDate>Tue, 22 Dec 2026 17:30:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSU20261222002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 16:40 WIB di sebagian wilayah Sumatera Utara, khususnya di ADIAN KOTING, AMANDRAYA, ANDAM DEWI, ANGKOLA BARAT, ANGKOLA SANGKUNUR, ANGKOLA SELATAN, ANGKOLA TIMUR, ARAMO, ARSE, BADIRI, BARUS UTARA, BATAHAN, BATANG ANGKOLA, BATANG NATAL, BATANG ONANG, BATANG SERANGAN, BATANG TORU, BERAMPU, BUKIT MALINTANG, DELI TUA, DOLOK PANRIBUAN, DOLOK SANGGUL, GIRSANG SIPANGAN BOLON, GUNUNG SITEMBER, HARIAN, HATONDUHAN, HILIMEGAI, HILISALAWA'AHE, HULU SIHAPAS, HURUNA, HUTA BARGOT, KERAJAAN, KOLANG, KOTANOPAN, LAE PARIRA, LEMBAH SORIK MARAPI, LINGGA BAYU, LINTONG NIHUTA, LOLOMATUA, LOLOWAU, LUMBAN JULU, LUMUT, MANDUAMAS, MARANCAR, MAZO, MEDAN AMPLAS, MEDAN BARU, MEDAN JOHOR, MEDAN MAIMUN, MEDAN POLONIA, MEDAN SELAYANG, MEREK, MUARA BATANG GADIS, MUARA BATANG TORU, MUARA SIPONGI, NAGA JUANG, NAMORAMBE, NATAL, O'O'U, ONAN GANJANG, ONOHAZUMBA, PADANG BOLAK JULU, PADANGSIDIMPUAN ANGKOLA JULU, PADANGSIDIMPUAN BATUNADUA, PADANGSIDIMPUAN HUTAIMBARU, PADANGSIDIMPUAN SELATAN, PADANGSIDIMPUAN TENGGARA, PADANGSIDIMPUAN UTARA, PAGARAN, PAGINDAR, PAHAE JAE, PAHAE JULU, PAKANTAN, PAKKAT, PANDAN, PANGARIBUAN, PANYABUNGAN, PANYABUNGAN BARAT, PANYABUNGAN SELATAN, PANYABUNGAN TIMUR, PANYABUNGAN UTARA, PARLILITAN, PARMONANGAN, PASARIBU TOBING, PATUMBAK, PERGETTENG GETTENG SENGKUT, PINANGSORI, POLLUNG, PULAU-PULAU BATU TIMUR, PUNCAK SORIK MARAPI, PURBA TUA, RANTO BAEK, SALAK, SARUDIK, SAWIT SEBERANG, SAYUR MATINGGI, SEI LEPAN, SIABU, SIATAS BARITA, SIBABANGUN, SIBOLGA KOTA, SIBOLGA SELATAN, SIBOLGA UTARA, SIBORONG-BORONG, SIDIKALANG, SIEMPAT NEMPU, SIEMPAT NEMPU HILIR, SIEMPAT RUBE, SIJAMAPOLANG, SILIMA PUNGGA PUNGGA, SIMANGUMBAN, SINUNUKAN, SIPAHUTAR, SIPIROK, SIPOHOLON, SIRANDORUNG, SIROMBU, SITAHUIS, SITELU TALI URANG JEHE, SORKAM, SORKAM BARAT, SOSOR GADONG, SUKA BANGUN, SUSUA, TAMBANGAN, TANAH PINEM, TANO TOMBANGAN ANGKOLA, TAPIAN NAULI, TARABINTANG, TARUTUNG, TIGALINGGA, TINADA, TUKKA, ULU PUNGKUT, ULUNOYO, ULUSUSUA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 19:40 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.12.002</guid>
+            <pubDate>Tue, 22 Dec 2026 16:30:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Riau</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CRU20261222003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 16:35 WIB di sebagian wilayah Riau, khususnya di BANDAR SEI KIJANG, BATANG CENAKU, BATANG GANGSAL, CONCONG, DAYUN, KELAYANG, KEMUNING, KERINCI KANAN, KUALA INDRAGIRI, LANGGAM, LUBUK BATU JAYA, MANDAH, PANGKALAN KURAS, PELALAWAN, RAKIT KULIM, SIBERIDA, TELUK MERANTI, TENAYAN RAYA, UKUI.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 19:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.14.003</guid>
+            <pubDate>Tue, 22 Dec 2026 16:25:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Papua Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CPB20261222001_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 18:30 WIT di sebagian wilayah Papua Barat, khususnya di MASYETA, MOSKONA BARAT, MOSKONA SELATAN, MOSKONA TIMUR, MOSKONA UTARA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:30 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.92.001</guid>
+            <pubDate>Tue, 22 Dec 2026 18:15:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Selatan</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSS20261222003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 16:45 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR KUMBANG, AIR SALEK, AIR SUGIHAN, BANYUASIN II, BELITANG II, BELITANG III, BELITANG MADANG RAYA, BELITANG MULYA, CEMPAKA, INDRALAYA, LEMPUING, LEMPUING JAYA, MADANG SUKU I, MADANG SUKU II, MAKARTI JAYA, MUARA PADANG, PANGKALAN LAMPAM, PULAU RIMAU, RAMBUTAN, SEMENDAWAI BARAT, SEMENDAWAI SUKU III, SEMENDAWAI TIMUR, SINAR PENINJAUAN, SUMBER MARGA TELANG, TANJUNG LAGO, TELUK GELAM, TULUNG SELAPAN.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 18:45 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.16.003</guid>
+            <pubDate>Tue, 22 Dec 2026 16:15:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Tengah</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKG20261222011_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 16:20 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KAHAYAN HILIR, MENDAWAI, PANGKALAN BANTENG, SEBANGAU KUALA, SERIBU RIAM, TASIK PAYAWAN.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 19:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.62.011</guid>
+            <pubDate>Tue, 22 Dec 2026 16:10:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Aceh</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CAH20261222002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 16:18 WIB di sebagian wilayah Aceh, khususnya di DARUL HIKMAH, RUNDENG, SAMPOINIET, SIMPANG KIRI, SULTAN DAULAT, SURO MAKMUR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 19:39 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.11.002</guid>
+            <pubDate>Tue, 22 Dec 2026 16:08:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Papua Tengah</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CPT20261222002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 17:40 WIT di sebagian wilayah Papua Tengah, khususnya di BIBIDA, DEIYAI  MIYO, DOGOMO, DUMADAMA, EKADIDE, KEBO, MUYE, NAKAMA, PANIAI BARAT, PANIAI TIMUR, PUGO DAGI, SIRIWO, TELUK DEYA, WEGEE BINO, WEGEE MUKA, YAGAI, YATAMO, YOUTADI.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 21:00 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.94.002</guid>
+            <pubDate>Tue, 22 Dec 2026 17:35:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Maluku</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CML20261222002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 17:15 WIT di sebagian wilayah Maluku, khususnya di ARU SELATAN TIMUR, ARU TENGAH, ARU TENGAH SELATAN, ARU TENGAH TIMUR, ARU UTARA TIMUR BATULEY, DAMER, DAWELOR DAWERA, FORDATA, KEPULAUAN ROMANG, KORMOMOLIN, MNDONA HIERA, MOA LAKOR, MOLU MARU, NIRUNMAS, PULAU LAKOR, PULAU LETI, PULAU-PULAU ARU, PULAU-PULAU BABAR, PULAU-PULAU BABAR TIMUR, PULAU-PULAU TERSELATAN, SIR-SIR, TANIMBAR UTARA, TEHORU, WER MAKTIAN, WER TAMRIAN, WETAR, WETAR BARAT, WETAR TIMUR, WETAR UTARA, WUAR LABOBAR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 20:15 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.81.002</guid>
+            <pubDate>Tue, 22 Dec 2026 17:00:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Bengkulu</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CBK20261222001_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 22 December 2026, 13:51 WIB di sebagian wilayah Bengkulu, khususnya di AIR NIPIS, AIR PERIUKAN, BANG HAJI, BUNGA MAS, CURUP, CURUP SELATAN, CURUP TENGAH, CURUP TIMUR, ILIR TALO, KAUR SELATAN, KAUR TENGAH, KAUR UTARA, KEBAWETAN, KEDURANG, KEDURANG ILIR, KELAM TENGAH, KEPAHIANG, KINAL, KOTA MANNA, LUAS, LUBUK SANDI, LUNGKANG KULE, MANNA, MERIGI, MERIGI KELINDANG, MERIGI SAKTI, MUARA SAHUNG, PADANG GUCI HILIR, PADANG GUCI HULU, PAGAR JATI, PASAR MANNA, PINO, PINO RAYA, SEBERANG MUSI, SEGINIM, SELUMA BARAT, SELUMA SELATAN, SELUMA TIMUR, SELUMA UTARA, SEMIDANG ALAS, SEMIDANG ALAS MARAS, SEMIDANG GUMAY, TABA PENANJUNG, TALO, TALO KECIL, TANJUNG KEMUNING, TEBAT KARAI, TETAP, UJAN MAS, ULU MANNA, ULU TALO.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 22 December 2026, 18:43 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.22.11.17.001</guid>
+            <pubDate>Tue, 22 Dec 2026 13:41:00 +0700</pubDate>
+        </item>
+        </channel>
+    </rss>
