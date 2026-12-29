@@ -52,3 +52,4 @@
 {"run_utc": "2026-12-28T06:05:39.774192+00:00", "index_status": 200, "n_items": 24, "n_new": 24, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 32.4}
 {"run_utc": "2026-12-28T16:26:49.960083+00:00", "index_status": 200, "n_items": 13, "n_new": 13, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 14.3}
 {"run_utc": "2026-12-29T01:01:49.440135+00:00", "index_status": 200, "n_items": 9, "n_new": 9, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 9.4}
+{"run_utc": "2026-12-29T08:12:48.897808+00:00", "index_status": 200, "n_items": 29, "n_new": 29, "n_failed": 0, "rss_saved": true, "errors": [], "duration_s": 38.2}
