@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <?xml-stylesheet type="text/xsl" href="/cap/nowcast-rss-style.xsl"?>
+    <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+        <channel>
+            <title>Peringatan Dini Cuaca BMKG</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/rss.xml</link>
+            <description>Peringatan Dini Cuaca dari BMKG (Badan Meteorologi, Klimatologi, dan Geofisika)</description>
+            <atom:link href="https://www.bmkg.go.id/alerts/nowcast/id/rss.xml" rel="self" type="application/rss+xml"/>
+            <language>id</language>
+            <copyright>public domain</copyright>
+            <pubDate>Thu, 31 Dec 2026 18:31:46 +0000</pubDate>
+            <lastBuildDate>Thu, 31 Dec 2026 18:31:46 +0000</lastBuildDate>
+            <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+            
+        <item>
+            <title>Hujan Lebat disertai Petir di Riau</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CRU20261231007_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 01:05 WIB di sebagian wilayah Riau, khususnya di BANGKINANG, BANGKINANG KOTA, BANTAN, BATANG CENAKU, BATANG GANGSAL, BATANG PERANAP, BENGKALIS, BONAI DARUSSALAM, KABUN, KAMPAR, KAMPAR KIRI, KAMPAR UTARA, KANDIS, KEPENUHAN, KEPENUHAN HULU, KERITANG, KOTO KAMPAR HULU, KUNTO DARUSSALAM, KUOK, MANDAU, PAGARAN TAPAH DARUSSALAM, PERANAP, PINGGIR, PINGGIR, PUCUK RANTAU, PUJUD, ROKAN IV KOTO, RUPAT, RUPAT UTARA, SALO, SINABOI, SINGINGI HILIR, SUNGAI MANDAU, SUNGAI SEMBILAN, TAMBUSAI UTARA, TANDUN, TAPUNG, TAPUNG HILIR, TAPUNG HULU, XIII KOTO KAMPAR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 04:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.14.007</guid>
+            <pubDate>Fri, 01 Jan 2027 01:00:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKU20261231002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 02:10 WITA di sebagian wilayah Kalimantan Utara, khususnya di BUNYU, MENTARANG, PESO, SEBUKU, SESAYAP HILIR, TANJUNG PALAS, TULIN ONSOI.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 05:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.65.002</guid>
+            <pubDate>Fri, 01 Jan 2027 02:00:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSB20261231009_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 01:06 WIB di sebagian wilayah Sumatera Barat, khususnya di AIRPURA, ASAM JUJUHAN, BATANG KAPAS, BAYANG, BUNGUS TELUK KABUNG, DANAU KEMBAR, GUNUNG TALANG, IV JURAI, IV NAGARI BAYANG UTARA, KAPUR IX, KOTO PARIK GADANG DIATEH, KOTO TANGAH, KOTO XI TARUSAN, KURANJI, LEMBAH GUMANTI, LENGAYANG, LINGGO SARI BAGANTI, LUBUK KILANGAN, PADANG LAWEH, PANCUNG SOAL, PANTAI CERMIN, PAUH, RANAH PESISIR, SANGIR BALAI JANGGO, SITIUNG, SUTERA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 03:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.13.009</guid>
+            <pubDate>Fri, 01 Jan 2027 00:56:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Tengah</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKG20261231010_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 00:25 WIB di sebagian wilayah Kalimantan Tengah, khususnya di JELAI, KUMAI, LAHEI, LAHEI BARAT, LAUNG TUHUP, MANDAU TALAWANG, PANTAI LUNCI, SUKAMARA, TEWEH SELATAN.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 03:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.62.010</guid>
+            <pubDate>Fri, 01 Jan 2027 00:15:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSU20261231005_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 00:45 WIB di sebagian wilayah Sumatera Utara, khususnya di BAKTIRAJA, DANAU TOBA, DOLOK SANGGUL, HARANGGAOL HORISON, HARIAN, LINTONG NIHUTA, MANDUAMAS, MUARA, PAGINDAR, PAKKAT, PALIPI, PANGURURAN, PARANGINAN, PARBULUAN, POLLUNG, PURBA, RONGGUR NIHUTA, SIANJAR MULA MULA, SILAHISABUNGAN, SIMANINDO, SIRANDORUNG, SITIO-TIO, SUMBUL, TARABINTANG.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 04:45 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.12.005</guid>
+            <pubDate>Fri, 01 Jan 2027 00:15:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sulawesi Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSR20261231002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 01:25 WITA di sebagian wilayah Sulawesi Utara, khususnya di TATAPAAN.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 03:45 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.71.002</guid>
+            <pubDate>Fri, 01 Jan 2027 01:05:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Papua</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CPU20261231011_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 02:00 WIT di sebagian wilayah Papua, khususnya di AIRU, ARSO, BIAK BARAT, BIAK KOTA, BRUYADORI, KAISENAR, KAUREH, KEPULAUAN ARURI, NAMBLUONG, NUMFOR BARAT, NUMFOR TIMUR, ORIDEK, ORKERI, PADAIDO, POIRU, POOM, PULAU YERUI, SAMOFA, SENGGI, SUPIORI SELATAN, SUPIORI TIMUR, SWANDIWE, TOWE, WARIS, WEB, WONAWA, YAFFI, YAPSI, YENDIDORI.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 04:00 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.91.011</guid>
+            <pubDate>Fri, 01 Jan 2027 01:55:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di DI Yogyakarta</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CYG20261231002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 00:00 WIB di sebagian wilayah DI Yogyakarta, khususnya di TANJUNGSARI.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 02:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.34.002</guid>
+            <pubDate>Thu, 31 Dec 2026 23:54:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Selatan</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSS20261231009_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 00:20 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR KUMBANG, AIR SALEK, AIR SUGIHAN, BABAT TOMAN, BANYUASIN II, BATANG HARI LEKO, BENAKAT, BTS. ULU, CEMPAKA, JEJAWI, KANDIS, KAYU AGUNG, LALAN, LEMPUING JAYA, MAKARTI JAYA, MUARA KELINGI, MUARA KUANG, MUARA LAKITAN, MUARA PADANG, MUARA SUGIHAN, MUARA TELANG, PAMPANGAN, PANGKALAN LAMPAM, PEDAMARAN, PLAKAT TINGGI, PULAU RIMAU, RAMBUTAN, RAWAS ILIR, SANGA DESA, SEMENDAWAI BARAT, SIRAH PULAU PADANG, SUMBER MARGA TELANG, SUNGAI KERUH, SUNGAI PINANG, TALANG UBI, TANJUNG LAGO, TELUK GELAM.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 02:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.16.009</guid>
+            <pubDate>Thu, 31 Dec 2026 23:50:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kep. Bangka Belitung</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CBB20261231011_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 31 December 2026, 23:40 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MEMBALONG, SELAT NASIK.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 02:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.19.011</guid>
+            <pubDate>Thu, 31 Dec 2026 23:30:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Aceh</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CAH20261231006_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 31 December 2026, 23:35 WIB di sebagian wilayah Aceh, khususnya di ARONGAN LAMBALEK, BABUL MAKMUR, BABUL RAHMAH, BABUSSALAM, BAKONGAN, BAKONGAN TIMUR, BAMBEL, BUKIT TUSAM, DANAU PARIS, GUNUNG MERIAH, KLUET SELATAN, KLUET TENGAH, KLUET TIMUR, KLUET UTARA, KOTA BAHAGIA, KOTA BAHARU, KRUENG SABEE, KUALA BARU, LAWE ALAS, LAWE SIGALA-GALA, LONGKIB, MEUKEK, PANGA, PASI RAJA, PASIE RAYA, PENANGGALAN, RUNDENG, SAMADUA, SAWANG, SEMADAM, SIMPANG KANAN, SIMPANG KIRI, SINGKIL, SINGKIL UTARA, SINGKOHOR, SULTAN DAULAT, SURO MAKMUR, TANOH ALAS, TAPAKTUAN, TEUNOM, TRUMON, TRUMON TENGAH, TRUMON TIMUR, WOYLA, WOYLA BARAT, WOYLA TIMUR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 02:55 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.11.006</guid>
+            <pubDate>Thu, 31 Dec 2026 23:25:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKB20261231003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 31 December 2026, 23:35 WIB di sebagian wilayah Kalimantan Barat, khususnya di BELIMBING, BELIMBING HULU, BELITANG HILIR, BELITANG HULU, KAPUAS, MUKOK, NANGA PINOH, PINOH UTARA, SAYAN, SEKADAU HILIR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 03:40 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.61.003</guid>
+            <pubDate>Thu, 31 Dec 2026 23:25:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Papua Barat Daya</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CPD20261231001_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 01:20 WIT di sebagian wilayah Papua Barat Daya, khususnya di ASES, BAMUSBAMA, BIKAR, KWESEFO, KWOOR, MIYAH, MIYAH SELATAN, MORAID, SAENGKEDUK, SAUSAPOR, SYUJAK, TINGGOUW, TOBOUW, YEMBUN.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 05:38 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.96.001</guid>
+            <pubDate>Fri, 01 Jan 2027 01:07:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Papua Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CPB20261231005_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 01 January 2027, 01:10 WIT di sebagian wilayah Papua Barat, khususnya di ARANDAY, AROBA, BABO, BINTUNI, CATUBOUW, FAK-FAK, FAK-FAK TENGAH, FAKFAK TIMUR TENGAH, KAITARO, KAYAUNI, KRAMONGMONGGA, KURI, MANOKWARI BARAT, MANOKWARI SELATAN, MANOKWARI TIMUR, MANOKWARI UTARA, MASNI, PRAFI, RASIEI, SIDEY, SUMURI, TELUK DUAIRI, TOMU, WAMESA, WARMARE, WASIOR, WONDIBOY.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 01 January 2027, 04:00 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.31.18.92.005</guid>
+            <pubDate>Fri, 01 Jan 2027 01:02:00 +0900</pubDate>
+        </item>
+        </channel>
+    </rss>
